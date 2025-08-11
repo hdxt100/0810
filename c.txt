@@ -1,0 +1,6 @@
+registration module
+opd module
+lab module
+pharmacy module
+ot module
+sick fit module
