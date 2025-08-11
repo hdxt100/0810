@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 new new new changes to b1 branch
+=======
+changes to b1 branch
+>>>>>>> 22b5566 (modify z.txt on b1)
 registration module
 opd module
 lab module
