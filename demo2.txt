@@ -1,5 +1,1 @@
-This is demo2 file in main branch
-<<<<<<< HEAD
-=======
-second change is done
->>>>>>> 3687436 (modify demo2.txt)
+This is demo2 file in main branch.
