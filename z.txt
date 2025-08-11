@@ -1,8 +1,6 @@
-<<<<<<< HEAD
-new new new changes to b1 branch
-=======
-changes to b1 branch
->>>>>>> 22b5566 (modify z.txt on b1)
+done
+main branch and b1 branch changes are done .
+>>>>>>> main
 registration module
 opd module
 lab module
